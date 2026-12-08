@@ -1,3 +1,5 @@
 In the "Sabotage Weapons" Folder you'll see a "Function" and "Models" folder. All contents in the "Function" folder go into the same directory as your deadspace2.exe. If you want the models that go with the Core Extractor and Heavy Pulse Rifle, then you need to drop the .strs from the "Models" folder into your Dead Space mod installer.
-For all .asi files to work you need the dinput8 and MinHook files.
+
+For all .asi files to work you need the dinput8 and MinHook files which can be found in the function folder in the Weapons of Sabotage folder.
+
 If you hear a series of beeps when starting your game, then that means the mods are active.
