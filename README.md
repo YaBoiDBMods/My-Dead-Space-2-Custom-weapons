@@ -11,3 +11,5 @@ Heavy Pulse Rifle = Agility Pulse Rifle
 Arc Welder = Bloody Javelin
 
 Pulse Shotgun = EarthGov Pulse Rifle
+
+Broken Blades Ripper = Forged Ripper
