@@ -16,3 +16,5 @@ Broken Blades Ripper = Forged Ripper
 
 Rocket Launcher = HeavyDuty Detonator
 
+Thermite thrower = Bloody Flamethrower
+
