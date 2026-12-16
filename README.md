@@ -18,3 +18,5 @@ Rocket Launcher = HeavyDuty Detonator
 
 Thermite thrower = Bloody Flamethrower
 
+Auto Javelin = Triage Javelin
+
