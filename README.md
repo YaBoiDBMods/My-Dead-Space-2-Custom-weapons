@@ -20,3 +20,4 @@ Thermite thrower = Bloody Flamethrower
 
 Auto Javelin = Triage Javelin
 
+Plasma Saw = Quickdraw Plasmacutter
